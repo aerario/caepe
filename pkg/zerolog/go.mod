@@ -1,18 +1,18 @@
-module github.com/HnH/onion/pkg/zerolog
+module github.com/aerario/caepe/pkg/zerolog
 
-go 1.21
+go 1.24.0
 
 require (
-	github.com/HnH/di v1.3.1
+	github.com/HnH/di v1.3.2
 	github.com/rs/zerolog v1.34.0
 	github.com/samber/slog-zerolog/v2 v2.9.0
 )
 
 require (
-	github.com/mattn/go-colorable v0.1.13 // indirect
-	github.com/mattn/go-isatty v0.0.19 // indirect
-	github.com/samber/lo v1.51.0 // indirect
+	github.com/mattn/go-colorable v0.1.14 // indirect
+	github.com/mattn/go-isatty v0.0.20 // indirect
+	github.com/samber/lo v1.52.0 // indirect
 	github.com/samber/slog-common v0.19.0 // indirect
-	golang.org/x/sys v0.12.0 // indirect
-	golang.org/x/text v0.22.0 // indirect
+	golang.org/x/sys v0.38.0 // indirect
+	golang.org/x/text v0.31.0 // indirect
 )

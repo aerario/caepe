@@ -1,5 +1,5 @@
-github.com/HnH/di v1.2.3 h1:jIxZwIbNws6eQ8L5kJ9XXG4ht1GZrPLdqqd0vABpXJs=
-github.com/HnH/di v1.2.3/go.mod h1:sP71rViGaOrF4EMY2ah55qncPAQcXaAFrqeDWzWuIl4=
+github.com/HnH/di v1.3.2 h1:hZUoFktjC5D0ASeNBdwgKVqrT4EE72XYFkVCwx+f4wY=
+github.com/HnH/di v1.3.2/go.mod h1:pEWZiHdGms8PTAmxGOBeFLucO8il4zc3J1nX9Uag998=
 github.com/davecgh/go-spew v1.1.0 h1:ZDRjVQ15GmhC3fiQ8ni8+OwkZQO4DARzQgrnXU1Liz8=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/pmezard/go-difflib v1.0.0 h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZbAQM=

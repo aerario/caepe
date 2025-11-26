@@ -1,9 +1,9 @@
-module github.com/HnH/onion
+module github.com/aerario/caepe
 
 go 1.21
 
 require (
-	github.com/HnH/di v1.2.3
+	github.com/HnH/di v1.3.2
 	github.com/stretchr/testify v1.7.0
 )
 

@@ -1,4 +1,4 @@
-package onion
+package caepe
 
 import (
 	"context"
@@ -9,7 +9,7 @@ import (
 	"github.com/HnH/di"
 	"github.com/stretchr/testify/suite"
 
-	"github.com/HnH/onion/internal/mocks"
+	"github.com/aerario/caepe/internal/mocks"
 )
 
 func TestApplicationSuite(t *testing.T) {

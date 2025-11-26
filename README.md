@@ -1,11 +1,10 @@
-# onion
+# caepe
 
 ```go
-var app = onion.New(
+var app = caepe.New(
     context.Background(),
-    onion.WithLogger(log),
     onion.WithContainer(di.NewContainer()),
-    onion.WithProviders(cfg),
+    onion.WithProviders(cfg, logger),
     onion.WithLayers(infrastructure.New(), domain.New(), application.New(), www.New()),
 )
 
