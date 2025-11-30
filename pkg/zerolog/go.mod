@@ -3,7 +3,7 @@ module github.com/aerario/caepe/pkg/zerolog
 go 1.24.0
 
 require (
-	github.com/HnH/di v1.3.2
+	github.com/HnH/di v1.3.3
 	github.com/rs/zerolog v1.34.0
 	github.com/samber/slog-zerolog/v2 v2.9.0
 )

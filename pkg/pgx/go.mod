@@ -4,7 +4,7 @@ go 1.25.1
 
 require (
 	github.com/AppsFlyer/go-sundheit v0.6.0
-	github.com/HnH/di v1.3.2
+	github.com/HnH/di v1.3.3
 	github.com/XSAM/otelsql v0.40.0
 	github.com/jackc/pgx/v5 v5.7.6
 	github.com/jmoiron/sqlx v1.4.0
