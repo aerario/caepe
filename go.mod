@@ -3,7 +3,7 @@ module github.com/aerario/caepe
 go 1.21
 
 require (
-	github.com/HnH/di v1.3.2
+	github.com/HnH/di v1.3.3
 	github.com/stretchr/testify v1.7.0
 )
 
